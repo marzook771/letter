@@ -181,11 +181,11 @@ body:not(.locked) .txt h1{animation:rise 1.2s ease both calc(var(--i)*.3s),shimm
     <div class="txt">
       <p class="arabic" lang="ar" dir="rtl" data-k="arabic" style="--i:0"></p>
       <p data-k="intro" style="--i:1"></p>
-      <h1 data-k="groom" style="--i:2"></h1>
-      <p class="parents" data-k="groomParents" style="--i:2"></p>
+      <h1 data-k="bride" style="--i:2"></h1>
+      <p class="parents" data-k="brideParents" style="--i:2"></p>
       <p class="amp" style="--i:3">&amp;</p>
-      <h1 data-k="bride" style="--i:4"></h1>
-      <p class="parents" data-k="brideParents" style="--i:4"></p>
+      <h1 data-k="groom" style="--i:4"></h1>
+      <p class="parents" data-k="groomParents" style="--i:4"></p>
       <p class="date" style="--i:5"><span data-k="dateText"></span></p>
       <p style="--i:5" data-k="timeText"></p>
     </div>
@@ -223,7 +223,7 @@ body:not(.locked) .txt h1{animation:rise 1.2s ease both calc(var(--i)*.3s),shimm
    ✏️ EDIT ALL WEDDING DETAILS HERE (sample values)
    ===================================================== */
 const DETAILS = {
-  initials: "M & F",                       // shown on the letter inside the envelope
+  initials: "F & M",                       // shown on the letter inside the envelope
   arabic: "بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",   // Arabic opening phrase
   intro: "With the blessings of Allah, we joyfully invite you to celebrate the marriage of",
   groom: "Marvan Basheer",
@@ -231,15 +231,15 @@ const DETAILS = {
   bride: "Fazeela Ashraf",
   brideParents: "Daughter of Mr. Ashraf & Mrs. Sameera",
   dateText: "Monday, 25 January 2027\n17 Sha’ban 1448",    // date as guests read it
-  timeText: "Nikah at 11:30 AM\nat bride House",        // time as guests read it
-  venue: "Ayanchery, Vadakara",
-  address: "Ayanchery, Keralam 673541",
+  timeText: "Nikah at 11:30 AM at\n bride House \n",        // time as guests read it
+  venue: "Palayad No.1 LP School, Pathiyarakkara",
+  address: "HJ9C+FR8, Pathiyarakkara, Keralam 673105",
 
   // Countdown target: YYYY-MM-DDTHH:MM:SS+05:30 (India time). Keep it matching the text above.
   countdownTo: "2027-01-25T11:30:00+05:30",
 
   // In Google Maps, open the venue, tap Share, copy the link and paste it here.
-  mapLink: "https://www.google.com/maps/search/?api=1&query=Ayanchery%2C+Keralam+673541&query_place_id=ChIJl7XKI9GApjsRbZZ69zdNXFE"
+  mapLink: "https://www.google.com/maps/search/?api=1&query=Palayad+No.1+LP+School%2C+Pathiyarakkara&query_place_id=ChIJwXsxiNyHpjsRlkIIFckgBQs"
 };
 /* ========== No need to edit below this line ========== */
 
